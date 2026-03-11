@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StyleHub - Online Fashion Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">StyleHub</a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="products.html?category=gents" class="nav-link">Gents Collection</a>
+      <a href="products.html?category=ladies" class="nav-link">Ladies Collection</a>
+      <a href="products.html?category=kids" class="nav-link">Kids Collection</a>
+      <a href="cart.html" class="nav-link cart-link">
+        Cart <span id="cart-count" class="cart-badge">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <h1>Discover Your Style</h1>
+      <p>Curated collections for every occasion</p>
+    </section>
+
+    <section class="categories">
+      <h2>Shop by Category</h2>
+      <div class="category-grid">
+        <a href="products.html?category=gents" class="category-card">
+          <div class="category-image" style="background-image: url('https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=600&h=400&fit=crop');"></div>
+          <h3>Gents Collection</h3>
+          <span class="category-cta">Shop Now →</span>
+        </a>
+        <a href="products.html?category=ladies" class="category-card">
+          <div class="category-image" style="background-image: url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&h=400&fit=crop');"></div>
+          <h3>Ladies Collection</h3>
+          <span class="category-cta">Shop Now →</span>
+        </a>
+        <a href="products.html?category=kids" class="category-card">
+          <div class="category-image" style="background-image: url('https://images.unsplash.com/photo-1503919545889-aef636e10ad4?w=600&h=400&fit=crop');"></div>
+          <h3>Kids Collection</h3>
+          <span class="category-cta">Shop Now →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="cart.js"></script>
+  <script>
+    document.getElementById('cart-count').textContent = getCartCount();
+  </script>
+</body>
+</html>
